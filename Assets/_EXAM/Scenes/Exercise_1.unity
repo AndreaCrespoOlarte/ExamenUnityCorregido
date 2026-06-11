@@ -2803,6 +2803,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 246480457}
     m_Modifications:
+    - target: {fileID: 2796563704499643729, guid: eabb09c2bed327c438ec80daefb11bdb, type: 3}
+      propertyPath: m_Mass
+      value: 0.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2796563704499643729, guid: eabb09c2bed327c438ec80daefb11bdb, type: 3}
+      propertyPath: m_LinearDamping
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 2796563704499643729, guid: eabb09c2bed327c438ec80daefb11bdb, type: 3}
+      propertyPath: m_AngularDamping
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 5242192446142802980, guid: eabb09c2bed327c438ec80daefb11bdb, type: 3}
       propertyPath: cooldownBar
       value: 
