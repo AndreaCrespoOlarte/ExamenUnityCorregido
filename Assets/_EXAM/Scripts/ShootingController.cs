@@ -5,6 +5,8 @@ public class ShootingController : MonoBehaviour
     private Camera cam;
     protected Vector2 AimPosition { get; private set; } //relative non-normalized vector THIS--->MOUSE
     [field: SerializeField] public float ShotCooldown { get; private set; } = 0.25f;
+
+    [field: SerializeField] public Rigidbody2D rb { get; private set; }
     public float TimeSinceLastShot { get; private set; }
     public bool CanShoot { get { return TimeSinceLastShot > ShotCooldown; } }
     
@@ -44,16 +46,24 @@ public class ShootingController : MonoBehaviour
         temp.transform.position = this.transform.position + (aimDirection * 2f);
 
         // 3. Orientamos la bala hacia donde apunta el vector
-        temp.transform.up = aimDirection;
+        temp.transform.right = aimDirection;
+
+        KnockBack(); 
 
         temp.Fire();
         shot.Play();
 
         TimeSinceLastShot = 0.0f;
     }
+
     public void FailedShoot()
     {
         invalidShot.Play();
         TimeSinceLastShot = 0.0f;
+    }
+
+    public void KnockBack()
+    {
+        rb.AddForce(-((Vector3)AimPosition).normalized, ForceMode2D.Impulse);
     }
 }
