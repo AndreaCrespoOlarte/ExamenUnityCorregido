@@ -17,6 +17,7 @@ public class ShootingController : MonoBehaviour
     {
         cam = Camera.main; // <- Útil per trobar la càmera principal
     }
+
     public void Update()
     {
         //transformació de la posició del mouse per pantalla a posiicó del joc
@@ -36,9 +37,15 @@ public class ShootingController : MonoBehaviour
     {
         Bullet temp = Instantiate(bullet, null).GetComponent<Bullet>();
 
-        //Broken, fix
-        temp.transform.position = this.transform.position + (Vector3)AimPosition;
-        temp.transform.right = AimPosition; //automatically normalized
+        // 1. Conseguimos la dirección normalizada (longitud = 1)
+        Vector3 aimDirection = ((Vector3)AimPosition).normalized;
+
+        // 2. Posicionamos la bala: posición del jugador + (dirección * 2 unidades)
+        temp.transform.position = this.transform.position + (aimDirection * 2f);
+
+        // 3. Orientamos la bala hacia donde apunta el vector
+        temp.transform.up = aimDirection;
+
         temp.Fire();
         shot.Play();
 
