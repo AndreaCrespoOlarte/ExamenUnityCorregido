@@ -13,7 +13,7 @@ public class Bullet : MonoBehaviour
 
     public void Fire()
     {
-        //hehe, broken
-        rb.AddForce(this.transform.up * fireImpulse, ForceMode2D.Impulse);
+        //Cambiar de this.transform.up a this.transform.right
+        rb.AddForce(this.transform.right * fireImpulse, ForceMode2D.Impulse);
     }
 }
