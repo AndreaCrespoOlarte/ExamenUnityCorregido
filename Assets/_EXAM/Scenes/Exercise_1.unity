@@ -522,14 +522,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 246480457}
     m_Modifications:
-    - target: {fileID: 612729002046228193, guid: edb69e3f7a958f9448ab23e311fd8dc1, type: 3}
-      propertyPath: parameter
-      value: SFXVolume
-      objectReference: {fileID: 0}
-    - target: {fileID: 612729002046228193, guid: edb69e3f7a958f9448ab23e311fd8dc1, type: 3}
-      propertyPath: targetMixer
-      value: 
-      objectReference: {fileID: 24100000, guid: 38f98dccb353425459742184f605a654, type: 2}
     - target: {fileID: 3478298634653747624, guid: edb69e3f7a958f9448ab23e311fd8dc1, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.14
@@ -570,17 +562,9 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 3932506786931910549, guid: edb69e3f7a958f9448ab23e311fd8dc1, type: 3}
-      propertyPath: m_text
-      value: Shoot me to Toggle SFX
-      objectReference: {fileID: 0}
     - target: {fileID: 6499864634827062824, guid: edb69e3f7a958f9448ab23e311fd8dc1, type: 3}
       propertyPath: m_Name
       value: SFXToggle
-      objectReference: {fileID: 0}
-    - target: {fileID: 7633417454726102264, guid: edb69e3f7a958f9448ab23e311fd8dc1, type: 3}
-      propertyPath: rotationRate
-      value: -30
       objectReference: {fileID: 0}
     - target: {fileID: 7734333187460786146, guid: edb69e3f7a958f9448ab23e311fd8dc1, type: 3}
       propertyPath: m_Camera
@@ -870,11 +854,6 @@ CanvasRenderer:
 --- !u!4 &531975730 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7182764681807448847, guid: eabb09c2bed327c438ec80daefb11bdb, type: 3}
-  m_PrefabInstance: {fileID: 1169446577183914636}
-  m_PrefabAsset: {fileID: 0}
---- !u!50 &564921892 stripped
-Rigidbody2D:
-  m_CorrespondingSourceObject: {fileID: 2796563704499643729, guid: eabb09c2bed327c438ec80daefb11bdb, type: 3}
   m_PrefabInstance: {fileID: 1169446577183914636}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &610946153
@@ -2820,10 +2799,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 246480457}
     m_Modifications:
-    - target: {fileID: 3352295619596921993, guid: eabb09c2bed327c438ec80daefb11bdb, type: 3}
-      propertyPath: <rb>k__BackingField
-      value: 
-      objectReference: {fileID: 564921892}
     - target: {fileID: 5242192446142802980, guid: eabb09c2bed327c438ec80daefb11bdb, type: 3}
       propertyPath: cooldownBar
       value: 
@@ -2885,14 +2860,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 246480457}
     m_Modifications:
-    - target: {fileID: 612729002046228193, guid: edb69e3f7a958f9448ab23e311fd8dc1, type: 3}
-      propertyPath: parameter
-      value: MusicVolume
-      objectReference: {fileID: 0}
-    - target: {fileID: 612729002046228193, guid: edb69e3f7a958f9448ab23e311fd8dc1, type: 3}
-      propertyPath: targetMixer
-      value: 
-      objectReference: {fileID: 24100000, guid: 38f98dccb353425459742184f605a654, type: 2}
     - target: {fileID: 3478298634653747624, guid: edb69e3f7a958f9448ab23e311fd8dc1, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.14
@@ -2933,17 +2900,9 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 3932506786931910549, guid: edb69e3f7a958f9448ab23e311fd8dc1, type: 3}
-      propertyPath: m_text
-      value: Shoot me to Toggle Music
-      objectReference: {fileID: 0}
     - target: {fileID: 6499864634827062824, guid: edb69e3f7a958f9448ab23e311fd8dc1, type: 3}
       propertyPath: m_Name
       value: MusicToggle
-      objectReference: {fileID: 0}
-    - target: {fileID: 7633417454726102264, guid: edb69e3f7a958f9448ab23e311fd8dc1, type: 3}
-      propertyPath: rotationRate
-      value: 30
       objectReference: {fileID: 0}
     - target: {fileID: 7734333187460786146, guid: edb69e3f7a958f9448ab23e311fd8dc1, type: 3}
       propertyPath: m_Camera
